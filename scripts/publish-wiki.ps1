@@ -6,7 +6,7 @@ param(
 )
 
 $RepoRoot = Resolve-Path "$PSScriptRoot/../../../.."
-$WikiSource = Join-Path $RepoRoot "NetworkModuleTest/Doc/Wiki"
+$WikiSource = Join-Path $RepoRoot "NetworkModuleTest/Docs/Wiki"
 $TempDir = Join-Path $env:TEMP "wiki-publish-$(Get-Random)"
 
 # URL 결정: 우선순위 — GH_TOKEN 환경변수 → gh CLI 토큰 → SSH
